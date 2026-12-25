@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   plan:
-    name: Terraform Plan
+    name: "Plan | run02 | 2026-12-24 20:16 PST"
     runs-on: ubuntu-24.04
 
     steps:
@@ -52,7 +52,7 @@ jobs:
           retention-days: 1
 
   apply:
-    name: Terraform Apply
+    name: "Apply | run02 | 2026-12-24 20:16 PST"
     runs-on: ubuntu-24.04
     needs: plan
 
